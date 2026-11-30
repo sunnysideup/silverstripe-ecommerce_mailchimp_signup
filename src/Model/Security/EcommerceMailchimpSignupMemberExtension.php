@@ -105,7 +105,6 @@ class EcommerceMailchimpSignupMemberExtension extends Extension
      */
     protected function getMailChimpAPI()
     {
-        require_once(Director::baseFolder() . '/vendor/drewm/mailchimp-api/src/MailChimp.php');
         if (self::$_mailchimp_api) {
             //..
         } else {

@@ -40,9 +40,8 @@ class EcommerceMailchimpSignupMemberExtension extends Extension
             $this->getOwner()->SignedUpToMailchimp = true;
             $this->getOwner()->write();
             return true;
-        } else {
-            return false;
         }
+        return false;
 
         return $result;
     }
@@ -69,9 +68,8 @@ class EcommerceMailchimpSignupMemberExtension extends Extension
             $this->getOwner()->SignedUpToMailchimp = true;
             $this->getOwner()->write();
             return true;
-        } else {
-            return false;
         }
+        return false;
     }
 
     /**
@@ -94,11 +92,7 @@ class EcommerceMailchimpSignupMemberExtension extends Extension
                 ],
             ]
         );
-        if ($mailChimp->success()) {
-            return true;
-        } else {
-            return false;
-        }
+        return $mailChimp->success();
     }
 
     /**

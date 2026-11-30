@@ -25,9 +25,10 @@
   "require": {
     "drewm/mailchimp-api": "*",
     "silverstripe/recipe-cms": "^6.0",
-    "sunnysideup/ecommerce": "dev-main"
+    "sunnysideup/ecommerce": "dev-main",
+    "silverstripe/framework": "^6.3.10"
   },
-  "extra": [],
+  "extra": {},
   "autoload": {
     "psr-4": {
       "Sunnysideup\\EcommerceMailchimpSignup\\": "src/"

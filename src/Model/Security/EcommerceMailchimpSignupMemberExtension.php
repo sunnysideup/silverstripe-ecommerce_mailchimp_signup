@@ -4,7 +4,6 @@ namespace Sunnysideup\EcommerceMailchimpSignup\Model\Security;
 
 use SilverStripe\Core\Extension;
 use DrewM\MailChimp\MailChimp;
-use SilverStripe\Control\Director;
 use SilverStripe\Core\Config\Config;
 use Sunnysideup\EcommerceMailchimpSignup\Model\Forms\EcommerceMailchimpSignupDecoratorFormFixes;
 
